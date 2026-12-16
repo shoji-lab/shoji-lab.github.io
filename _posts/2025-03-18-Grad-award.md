@@ -1,9 +1,8 @@
 ---
 layout: post
-title: "【研究室】B4の金田が令和6年度静岡大学情報学部長学習奨励賞を受賞"
-categories: 研究室
-title_en: "[Laboratory] B4 student Kanada received the 2024 Dean’s Award for Academic Excellence, Faculty of Informatics, Shizuoka University"
-
+title: "【受賞】B4の金田が令和6年度静岡大学情報学部長学習奨励賞を受賞"
+categories: 受賞
+title_en: "[Award] B4 student Kanada received the 2024 Dean’s Award for Academic Excellence, Faculty of Informatics, Shizuoka University"
 ---
 
 本日3月18日、令和6年度静岡大学学位記授与式・祝賀会にて、
@@ -20,4 +19,4 @@ B4の金田君が **「静岡大学情報学部長学習奨励賞」** を受賞
 
 --------**受賞した金田君のコメント**----------------------------  
 コツコツ努力してきた結果が、学習奨励賞という形で残すことができて、とても嬉しいです。  
-この結果に満足せず、大学院でも地道な努力を続けていきたいと思います。  
+この結果に満足せず、大学院でも地道な努力を続けていきたいと思います。

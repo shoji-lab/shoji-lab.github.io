@@ -1,7 +1,7 @@
 ---
 layout: post
 title: "【受賞】B4の中野が学長表彰を受賞しました！"
-categories: 発表
+categories: 受賞
 title_en: "[Award] Nakano from B4 received the President's Award!"
 ---
 

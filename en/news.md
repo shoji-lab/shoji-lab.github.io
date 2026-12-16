@@ -3,7 +3,6 @@ layout: page
 title: "News on Shoji Lab. Shizuoka Univ."
 permalink: /en/news/
 description: "静岡大学情報学部行動情報学科で情報アクセス技術の研究を行っている「莊司慶行研究室」の、最近の活動内容や雑記の一覧です。"
-
 ---
 
 This page features news and updates from the Shoji Laboratory, such as conference participation, events, and everyday life in the lab.
@@ -13,11 +12,12 @@ Please note that some news titles and articles are written in Japanese. We recom
 <div class="news-container">
   <!-- カテゴリ選択ボタン -->
   <div class="category-buttons">
-    <button class="category-button" data-category="all">すべて</button>
-    <button class="category-button" data-category="論文">論文</button>
-    <button class="category-button" data-category="研究室">研究室</button>
-    <button class="category-button" data-category="発表">発表</button>
-    <button class="category-button" data-category="雑談">雑談</button>
+    <button class="category-button" data-category="all">All</button>
+    <button class="category-button" data-category="研究室">Lab</button>
+    <button class="category-button" data-category="論文">Publication</button>
+    <button class="category-button" data-category="発表">Presentation</button>
+    <button class="category-button" data-category="受賞">Award</button>
+    <button class="category-button" data-category="雑談">Lab Life</button>
   </div>
 
 <div class="view-toggle" role="group" aria-label="表示切替">
@@ -28,7 +28,6 @@ Please note that some news titles and articles are written in Japanese. We recom
     <span class="view-icon view-icon--list" aria-hidden="true"></span>
   </button>
 </div>
-
 
   <!-- ニュース一覧 -->
   <!-- <div class="news-list">
@@ -346,23 +345,22 @@ Please note that some news titles and articles are written in Japanese. We recom
 
 </style>
 
-
 <div class="lab-news-list news-view" data-view="card">
   {%- assign date_format = site.minima.date_format | default: "%b %-d, %Y" -%}
 
-  {%- for post in site.posts -%}
-    {%- assign thumb = post.thumbnail | default: post.image | default: post.thumb | default: "" -%}
-    {%- if thumb == "" -%}
-      {%- assign html = post.content | markdownify -%}
-      {%- assign split_by_src = html | split: 'src="' -%}
-      {%- if split_by_src.size > 1 -%}
-        {%- assign after_src = split_by_src[1] -%}
-        {%- assign thumb = after_src | split: '"' | first -%}
-      {%- endif -%}
-    {%- endif -%}
-    {%- if thumb != "" and (thumb contains '://') == false -%}
-      {%- assign thumb = thumb | relative_url -%}
-    {%- endif -%}
+{%- for post in site.posts -%}
+{%- assign thumb = post.thumbnail | default: post.image | default: post.thumb | default: "" -%}
+{%- if thumb == "" -%}
+{%- assign html = post.content | markdownify -%}
+{%- assign split_by_src = html | split: 'src="' -%}
+{%- if split_by_src.size > 1 -%}
+{%- assign after_src = split_by_src[1] -%}
+{%- assign thumb = after_src | split: '"' | first -%}
+{%- endif -%}
+{%- endif -%}
+{%- if thumb != "" and (thumb contains '://') == false -%}
+{%- assign thumb = thumb | relative_url -%}
+{%- endif -%}
 
     {%- assign card_classes = "lab-news-card" -%}
     {%- if thumb == "" -%}
@@ -370,15 +368,15 @@ Please note that some news titles and articles are written in Japanese. We recom
     {%- endif -%}
 
 {%- capture cats -%}
-  {%- for c in post.categories -%}
-    {{ c | downcase }}{% unless forloop.last %} {% endunless %}
-  {%- endfor -%}
+{%- for c in post.categories -%}
+{{ c | downcase }}{% unless forloop.last %} {% endunless %}
+{%- endfor -%}
 {%- endcapture -%}
 
 {%- capture tags -%}
-  {%- for t in post.tags -%}
-    {{ t | downcase }}{% unless forloop.last %} {% endunless %}
-  {%- endfor -%}
+{%- for t in post.tags -%}
+{{ t | downcase }}{% unless forloop.last %} {% endunless %}
+{%- endfor -%}
 {%- endcapture -%}
 
     <!-- <a class="{{ card_classes }} news-item" href="{{ post.url | relative_url }}" data-category="{{ cats | downcase }}" data-tags="{{ tags | downcase }}" > -->
@@ -434,7 +432,9 @@ Please note that some news titles and articles are written in Japanese. We recom
         {%- endif -%}
       </div>
     </a>
-  {%- endfor -%}
+
+{%- endfor -%}
+
 </div>
 
 <style>

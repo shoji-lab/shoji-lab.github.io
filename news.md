@@ -3,7 +3,6 @@ layout: page
 title: News
 permalink: /news/
 description: "静岡大学情報学部行動情報学科で情報アクセス技術の研究を行っている「莊司慶行研究室」の、最近の活動内容や雑記の一覧です。"
-
 ---
 
 莊司研究室の活動を掲載しています！
@@ -12,9 +11,10 @@ description: "静岡大学情報学部行動情報学科で情報アクセス技
   <!-- カテゴリ選択ボタン -->
   <div class="category-buttons">
     <button class="category-button" data-category="all">すべて</button>
-    <button class="category-button" data-category="論文">論文</button>
     <button class="category-button" data-category="研究室">研究室</button>
+    <button class="category-button" data-category="論文">論文</button>
     <button class="category-button" data-category="発表">発表</button>
+    <button class="category-button" data-category="受賞">受賞</button>
     <button class="category-button" data-category="雑談">雑談</button>
   </div>
 
@@ -26,7 +26,6 @@ description: "静岡大学情報学部行動情報学科で情報アクセス技
     <span class="view-icon view-icon--list" aria-hidden="true"></span>
   </button>
 </div>
-
 
   <!-- ニュース一覧 -->
   <!-- <div class="news-list">
@@ -344,23 +343,22 @@ description: "静岡大学情報学部行動情報学科で情報アクセス技
 
 </style>
 
-
 <div class="lab-news-list news-view" data-view="card">
   {%- assign date_format = site.minima.date_format | default: "%b %-d, %Y" -%}
 
-  {%- for post in site.posts -%}
-    {%- assign thumb = post.thumbnail | default: post.image | default: post.thumb | default: "" -%}
-    {%- if thumb == "" -%}
-      {%- assign html = post.content | markdownify -%}
-      {%- assign split_by_src = html | split: 'src="' -%}
-      {%- if split_by_src.size > 1 -%}
-        {%- assign after_src = split_by_src[1] -%}
-        {%- assign thumb = after_src | split: '"' | first -%}
-      {%- endif -%}
-    {%- endif -%}
-    {%- if thumb != "" and (thumb contains '://') == false -%}
-      {%- assign thumb = thumb | relative_url -%}
-    {%- endif -%}
+{%- for post in site.posts -%}
+{%- assign thumb = post.thumbnail | default: post.image | default: post.thumb | default: "" -%}
+{%- if thumb == "" -%}
+{%- assign html = post.content | markdownify -%}
+{%- assign split_by_src = html | split: 'src="' -%}
+{%- if split_by_src.size > 1 -%}
+{%- assign after_src = split_by_src[1] -%}
+{%- assign thumb = after_src | split: '"' | first -%}
+{%- endif -%}
+{%- endif -%}
+{%- if thumb != "" and (thumb contains '://') == false -%}
+{%- assign thumb = thumb | relative_url -%}
+{%- endif -%}
 
     {%- assign card_classes = "lab-news-card" -%}
     {%- if thumb == "" -%}
@@ -368,15 +366,15 @@ description: "静岡大学情報学部行動情報学科で情報アクセス技
     {%- endif -%}
 
 {%- capture cats -%}
-  {%- for c in post.categories -%}
-    {{ c | downcase }}{% unless forloop.last %} {% endunless %}
-  {%- endfor -%}
+{%- for c in post.categories -%}
+{{ c | downcase }}{% unless forloop.last %} {% endunless %}
+{%- endfor -%}
 {%- endcapture -%}
 
 {%- capture tags -%}
-  {%- for t in post.tags -%}
-    {{ t | downcase }}{% unless forloop.last %} {% endunless %}
-  {%- endfor -%}
+{%- for t in post.tags -%}
+{{ t | downcase }}{% unless forloop.last %} {% endunless %}
+{%- endfor -%}
 {%- endcapture -%}
 
     <!-- <a class="{{ card_classes }} news-item" href="{{ post.url | relative_url }}" data-category="{{ cats | downcase }}" data-tags="{{ tags | downcase }}" > -->
@@ -433,7 +431,9 @@ description: "静岡大学情報学部行動情報学科で情報アクセス技
         {%- endif -%}
       </div>
     </a>
-  {%- endfor -%}
+
+{%- endfor -%}
+
 </div>
 
 <style>
