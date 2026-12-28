@@ -1,8 +1,8 @@
 ---
 layout: page
-title: "News on Shoji Lab. Shizuoka Univ."
+title: "News"
 permalink: /en/news/
-description: "静岡大学情報学部行動情報学科で情報アクセス技術の研究を行っている「莊司慶行研究室」の、最近の活動内容や雑記の一覧です。"
+description: "Recent news and activities of the Shoji Laboratory, which studies information access technologies at Shizuoka University."
 ---
 
 This page features news and updates from the Shoji Laboratory, such as conference participation, events, and everyday life in the lab.

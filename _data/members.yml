@@ -1,0 +1,146 @@
+# メンバー一覧のデータ。日本語版(/member/)と英語版(/en/member/)の両方に反映される。
+#
+# 同じ時期に進級する人を1つのグループにまとめる。進級時はグループの grade だけを変える。
+# 9月入学などで進級時期が違う人は、同じ学年でも別のグループにする（ページでは1つの見出しにまとまる）。
+# 同じ学年の中では、ここに書いた順に表示される。
+#
+# grade          : _data/member_grades.yml にある id（必須）
+# members        : そのグループの人
+#   name / name_en : 名前（必須）
+#   id             : 個人ページ members/<id>.md のファイル名。個人ページがなければ書かない
+#   photo          : assets/img/members/ の画像ファイル名。なければ書かない（代替画像になる）
+#   note / note_en : 学年の代わりに表示する文字（職位や卒業年月など）
+
+- grade: faculty
+  members:
+    - name: 莊司 慶行
+      name_en: Yoshiyuki Shoji
+      id: yoshiyuki_shoji
+      photo: yoshiyuki_shoji.jpg
+      note: 講師
+      note_en: Lecturer
+
+- grade: M2
+  members:
+    - name: 大江 優真
+      name_en: Yuma Oe
+      id: yuma_oe
+      photo: yuma_oe.jpg
+
+    - name: 金田 悠路
+      name_en: Yuro Kanada
+      id: yuro_kanada
+      photo: yuro_kanada.jpg
+
+    - name: 吉原 哉偉翔
+      name_en: Naito Yoshihara
+      id: naito_yoshihara
+      photo: naito_yoshihara.jpg
+
+    - name: 渡邊 磨王斗
+      name_en: Maoto Watanabe
+      id: maoto_watanabe
+      photo: maoto_watanabe.jpg
+
+- grade: M1
+  members:
+    - name: 杉田 大知
+      name_en: Daichi Sugita
+      id: daichi_sugita
+      photo: daichi_sugita.jpg
+
+    - name: 矢崎 直音
+      name_en: Naoto Yazaki
+      id: naoto_yazaki
+      photo: naoto_yazaki.jpg
+
+# 9月に進級するグループ
+- grade: M1
+  members:
+    - name: 和田 泰幸
+      name_en: Yasuyuki Wada
+      id: yasuyuki_wada
+      photo: yasuyuki_wada.jpg
+
+- grade: B4
+  members:
+    - name: 大倉 子龍
+      name_en: Shiryu Okura
+      id: shiryu_okura
+      photo: shiryu_okura.webp
+
+    - name: 杣友 紡
+      name_en: Tsumugu Somatomo
+      id: tsumugu_somatomo
+      photo: tsumugu_somatomo.jpg
+
+- grade: B3
+  members:
+    - name: 澤井 健太
+      name_en: Kenta Sawai
+      id: kenta_sawai
+      photo: kenta_sawai.jpg
+
+    - name: 山田 智生
+      name_en: Tomoki Yamada
+      id: tomoki_yamada
+      photo: tomoki_yamada.jpg
+
+    - name: 中野 佑月
+      name_en: Yuzuki Nakano
+      id: yuzuki_nakano
+      photo: yuzuki_nakano.jpg
+
+    - name: 平塚 倖彌
+      name_en: Komi Hiratsuka
+      id: komi_hiratsuka
+      photo: koumi_hiratsuka.webp
+
+- grade: alumni
+  members:
+    - name: 山口 俊
+      name_en: Shun Yamaguchi
+      id: shun_yamaguchi
+      photo: shun_yamaguchi.jpg
+      note: 2026年9月卒業
+      note_en: Graduated September 2026
+
+    - name: 中野 暁登
+      name_en: Akito Nakano
+      id: akito_nakano
+      photo: akito_nakano.jpg
+      note: 2026年3月卒業
+      note_en: Graduated March 2026
+
+    - name: Eduards Teteris
+      name_en: Eduards Teteris
+      id: eduards_teteris
+      photo: eduards_teteris.jpg
+      note: 2026年3月卒業
+      note_en: Graduated March 2026
+
+    - name: VU THI NGOC ANH
+      name_en: Vu Thi Ngoc Anh
+      photo: anh.jpg
+      note: 2024年9月卒業
+      note_en: Graduated September 2024
+
+    - name: 稲垣 桃
+      name_en: Momo Inagaki
+      note: 2024年3月修了
+      note_en: Graduated March 2024
+
+    - name: 廣田 雄亮
+      name_en: Yusuke Hirota
+      note: 2024年3月修了
+      note_en: Graduated March 2024
+
+    - name: 坂巻 祥太
+      name_en: Shota Sakamaki
+      note: 2024年3月卒業
+      note_en: Graduated March 2024
+
+    - name: 竹内 萌々
+      name_en: Momo Takeuchi
+      note: 2024年3月卒業
+      note_en: Graduated March 2024

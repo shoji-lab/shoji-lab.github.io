@@ -1,0 +1,83 @@
+{%- comment -%}
+  メンバー一覧。データは _data/members.yml と _data/member_grades.yml。
+  使い方: include member_list.html lang="ja"（または "en"）
+{%- endcomment -%}
+<style>
+.image-tile {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr); /* 横に3列 */
+    gap: 20px; /* 画像間の隙間 */
+}
+
+.image-tile a {
+    position: relative;
+    display: block;
+    overflow: hidden;
+}
+
+.image-tile img {
+    width: 100%;
+    height: auto;
+    object-fit: cover; /* 画像をトリム */
+    filter: brightness(50%); /* 初期状態で暗くする */
+    transition: filter 0.3s ease, transform 0.3s ease;
+}
+
+.image-tile a:hover img {
+    filter: brightness(100%); /* ホバー時に鮮明にする */
+}
+
+.image-tile .caption {
+    position: absolute;
+    min-width: 150px; /* 最小幅を設定 */
+    max-width: 80%; /* 最大幅を画像幅の80%に制限 */
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    background-color: rgba(0, 0, 0, 0.6); /* 背景の半透明黒 */
+    color: #fff; /* テキストの色 */
+    padding: 4%;
+    text-align: center;
+    font-size: 1.5em; /* キャプションのフォントサイズ */
+    opacity: 1; /* 初期状態で表示 */
+    transition: opacity 0.3s ease; /* ホバー時のフェードアウト */
+}
+
+h3.fullname{
+    white-space: normal;
+}
+
+p.grade{
+    font-size: small;
+}
+
+.image-tile a:hover .caption {
+    opacity: 0%; /* ホバー時に文字を非表示 */
+}
+</style>
+{% for grade in site.data.member_grades %}
+{%- assign groups = site.data.members | where: "grade", grade.id -%}
+{%- if groups.size > 0 -%}
+<h1>{% if include.lang == "en" %}{{ grade.heading_en }}{% else %}{{ grade.heading }}{% endif %}</h1>
+<div class="image-tile">
+{%- for group in groups -%}
+{%- for m in group.members -%}
+{%- if include.lang == "en" -%}
+{%- assign name = m.name_en -%}
+{%- assign label = m.note_en | default: grade.label_en -%}
+{%- else -%}
+{%- assign name = m.name -%}
+{%- assign label = m.note | default: grade.label -%}
+{%- endif -%}
+{%- assign photo = m.photo | default: "no-photo-01.png" %}
+<a{% if m.id %} href="/member/{{ m.id }}.html"{% endif %}>
+<img src="/assets/img/members/{{ photo }}" alt="{{ name | escape }}">
+<div class="caption">
+<h3 class="fullname">{{ name | escape }}</h3>
+<p class="grade">{{ label | escape }}</p></div>
+</a>
+{%- endfor -%}
+{%- endfor %}
+</div>
+{% endif -%}
+{% endfor %}

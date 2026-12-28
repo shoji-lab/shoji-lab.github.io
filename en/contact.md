@@ -1,6 +1,6 @@
 ---
 layout: page
-title: Contact to Shoji Lab. Shizuoka Univ.
+title: "Contact"
 permalink: /en/contact/
 form: true
 lang: en

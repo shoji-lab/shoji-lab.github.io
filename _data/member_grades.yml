@@ -1,0 +1,33 @@
+# メンバー一覧の区分。この順に表示され、該当者がいない区分は表示されない。
+# heading は見出し、label は写真の上に出る文字（members.yml の note が優先される）。
+- id: faculty
+  heading: 教員
+  heading_en: Faculty
+
+- id: M2
+  heading: 修士2年生
+  heading_en: Master’s Students (2nd Year)
+  label: 修士2年
+  label_en: M2
+
+- id: M1
+  heading: 修士1年生
+  heading_en: Master’s Students (1st Year)
+  label: 修士1年
+  label_en: M1
+
+- id: B4
+  heading: 学部4年生
+  heading_en: Undergraduate Students (4th Year)
+  label: 学部4年
+  label_en: B4
+
+- id: B3
+  heading: 学部3年生
+  heading_en: Undergraduate Students (3rd Year)
+  label: 学部3年
+  label_en: B3
+
+- id: alumni
+  heading: OB / OG
+  heading_en: Alumni

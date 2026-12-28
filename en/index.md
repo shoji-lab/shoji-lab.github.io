@@ -1,7 +1,7 @@
 ---
 layout: home
 permalink: /en/
-title: "Shoji Laboratory, Shozuoka University Japan"
+title: "Shoji Laboratory, Shizuoka University Japan"
 description: "Shoji Lab at Shizuoka University conducts research on information access technologies, focusing on search, retrieval, and human-centered interaction in the era of generative AI."
 lang: en
 ---
