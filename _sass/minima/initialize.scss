@@ -22,6 +22,10 @@ $on-laptop:        800px !default;
 $on-medium:        $on-palm !default;
 $on-large:         $on-laptop !default;
 
+// ヘッダーのメニューを横並びにする最小幅（これ未満はハンバーガー表示）。
+// 右上の JP/EN 切替と重ならない幅にしている。
+$on-nav:           960px !default;
+
 // Use media queries like this:
 // @include media-query($on-palm) {
 //   .wrapper {

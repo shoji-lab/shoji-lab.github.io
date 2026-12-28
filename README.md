@@ -35,9 +35,10 @@ title_en: "[Presentation] Mr. Oda and Ms. Inagaki received awards at DBWS 2023"
 
 - `title`:日本語タイトル。先頭に `【発表】` のようにカテゴリ名を付ける。
 - `categories`:次の4つのいずれかを指定する。
-  - `論文`
   - `研究室`
+  - `論文`
   - `発表`
+  - `受賞`
   - `雑談`
 - `title_en`:英語タイトル。先頭に `[Presentation]` のようにカテゴリの英語名を付ける。表記は同じカテゴリの過去記事に合わせる。
 
